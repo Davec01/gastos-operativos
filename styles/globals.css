@@ -121,3 +121,35 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* ── Rediseño Viacotur (misma línea que preoperacional) ── */
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-archivo), var(--font-inter), sans-serif;
+}
+
+@theme {
+  --color-vt-navy: #0c003e;
+  --color-vt-track: #3a3170;
+  --color-vt-accent: #f5b301;
+  --color-vt-ink: #14122b;
+  --color-vt-body: #3f3c5c;
+  --color-vt-muted: #5d5a78;
+  --color-vt-line: #d6d6e3;
+  --color-vt-divider: #eeeef4;
+  --color-vt-bg: #f3f4f8;
+  --color-vt-soft: #eceaf6;
+  --color-vt-lavender: #c9c5e8;
+  --color-vt-ok: #0f6b5c;
+  --color-vt-okbg: #e3f3ef;
+  --color-vt-oktext: #0b5247;
+  --color-vt-warn: #c2410c;
+  --color-vt-warnbg: #fff0e6;
+  --color-vt-warntext: #9a3209;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
